@@ -1,0 +1,910 @@
+{
+  "findings": [
+    {
+      "description": "EternalBlue SMB scanning в сети организации. Источник: 10.0.0.1",
+      "asset": "192.168.0.1",
+      "remediation": "Apply MS17-010 patch, disable SMBv1",
+      "vulnerability_id": "PTNAD-2146",
+      "evidence": "packets_1.pcap, session_id=143473, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0001"
+    },
+    {
+      "description": "DNS tunneling activity в сети организации. Источник: 10.0.0.2",
+      "asset": "192.168.0.2",
+      "remediation": "Block suspicious DNS servers, implement DNSSEC",
+      "vulnerability_id": "PTNAD-3756",
+      "evidence": "packets_2.pcap, session_id=253505, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "SSH brute force attack в сети организации. Источник: 10.0.0.3",
+      "asset": "server-5.company.local",
+      "remediation": "Configure fail2ban, use key-based authentication",
+      "vulnerability_id": "CVE-2024-0003",
+      "evidence": "packets_3.pcap, session_id=194861, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0003"
+    },
+    {
+      "description": "SQL injection attempt в сети организации. Источник: 10.0.0.4",
+      "asset": "192.168.0.4",
+      "remediation": "Implement WAF rules, parameterized queries",
+      "vulnerability_id": "PTNAD-9540",
+      "evidence": "packets_4.pcap, session_id=620991, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "RDP BlueKeep exploitation в сети организации. Источник: 10.0.0.5",
+      "asset": "192.168.0.5",
+      "remediation": "Apply CVE-2019-0708 patch, restrict RDP access",
+      "vulnerability_id": "PTNAD-8248",
+      "evidence": "packets_5.pcap, session_id=901388, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0005"
+    },
+    {
+      "description": "PrintNightmare attempts в сети организации. Источник: 10.0.0.6",
+      "asset": "server-28.company.local",
+      "remediation": "Stop Print Spooler service on DCs, apply KB5004945",
+      "vulnerability_id": "CVE-2024-0006",
+      "evidence": "packets_6.pcap, session_id=760193, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "BloodHound enumeration в сети организации. Источник: 10.0.0.7",
+      "asset": "192.168.0.7",
+      "remediation": "Harden Active Directory, monitor LSASS",
+      "vulnerability_id": "PTNAD-8718",
+      "evidence": "packets_7.pcap, session_id=679863, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0007"
+    },
+    {
+      "description": "Mimikatz activity detected в сети организации. Источник: 10.0.0.8",
+      "asset": "192.168.0.8",
+      "remediation": "Deploy EDR, isolate compromised hosts",
+      "vulnerability_id": "PTNAD-3606",
+      "evidence": "packets_8.pcap, session_id=994738, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "Cobalt Strike beacon traffic в сети организации. Источник: 10.0.0.9",
+      "asset": "server-2.company.local",
+      "remediation": "Block C2 domains, analyze network traffic",
+      "vulnerability_id": "CVE-2024-0009",
+      "evidence": "packets_9.pcap, session_id=437564, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0009"
+    },
+    {
+      "description": "Log4Shell exploitation detected в сети организации. Источник: 10.0.1.10",
+      "asset": "192.168.0.10",
+      "remediation": "Update Log4j to version 2.17.0+",
+      "vulnerability_id": "PTNAD-8486",
+      "evidence": "packets_10.pcap, session_id=701448, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "EternalBlue SMB scanning в сети организации. Источник: 10.0.1.11",
+      "asset": "192.168.0.11",
+      "remediation": "Apply MS17-010 patch, disable SMBv1",
+      "vulnerability_id": "PTNAD-7708",
+      "evidence": "packets_11.pcap, session_id=962393, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0011"
+    },
+    {
+      "description": "DNS tunneling activity в сети организации. Источник: 10.0.1.12",
+      "asset": "server-28.company.local",
+      "remediation": "Block suspicious DNS servers, implement DNSSEC",
+      "vulnerability_id": "CVE-2024-0012",
+      "evidence": "packets_12.pcap, session_id=818268, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "SSH brute force attack в сети организации. Источник: 10.0.1.13",
+      "asset": "192.168.0.13",
+      "remediation": "Configure fail2ban, use key-based authentication",
+      "vulnerability_id": "PTNAD-6369",
+      "evidence": "packets_13.pcap, session_id=444335, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0013"
+    },
+    {
+      "description": "SQL injection attempt в сети организации. Источник: 10.0.1.14",
+      "asset": "192.168.0.14",
+      "remediation": "Implement WAF rules, parameterized queries",
+      "vulnerability_id": "PTNAD-8525",
+      "evidence": "packets_14.pcap, session_id=490167, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "RDP BlueKeep exploitation в сети организации. Источник: 10.0.1.15",
+      "asset": "server-18.company.local",
+      "remediation": "Apply CVE-2019-0708 patch, restrict RDP access",
+      "vulnerability_id": "CVE-2024-0015",
+      "evidence": "packets_15.pcap, session_id=294042, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0015"
+    },
+    {
+      "description": "PrintNightmare attempts в сети организации. Источник: 10.0.1.16",
+      "asset": "192.168.0.16",
+      "remediation": "Stop Print Spooler service on DCs, apply KB5004945",
+      "vulnerability_id": "PTNAD-3523",
+      "evidence": "packets_16.pcap, session_id=216840, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "BloodHound enumeration в сети организации. Источник: 10.0.1.17",
+      "asset": "192.168.0.17",
+      "remediation": "Harden Active Directory, monitor LSASS",
+      "vulnerability_id": "PTNAD-4649",
+      "evidence": "packets_17.pcap, session_id=688834, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0017"
+    },
+    {
+      "description": "Mimikatz activity detected в сети организации. Источник: 10.0.1.18",
+      "asset": "server-28.company.local",
+      "remediation": "Deploy EDR, isolate compromised hosts",
+      "vulnerability_id": "CVE-2024-0018",
+      "evidence": "packets_18.pcap, session_id=748323, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "Cobalt Strike beacon traffic в сети организации. Источник: 10.0.1.19",
+      "asset": "192.168.0.19",
+      "remediation": "Block C2 domains, analyze network traffic",
+      "vulnerability_id": "PTNAD-4116",
+      "evidence": "packets_19.pcap, session_id=390994, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0019"
+    },
+    {
+      "description": "Log4Shell exploitation detected в сети организации. Источник: 10.0.2.20",
+      "asset": "192.168.0.20",
+      "remediation": "Update Log4j to version 2.17.0+",
+      "vulnerability_id": "PTNAD-4500",
+      "evidence": "packets_20.pcap, session_id=581765, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "EternalBlue SMB scanning в сети организации. Источник: 10.0.2.21",
+      "asset": "server-14.company.local",
+      "remediation": "Apply MS17-010 patch, disable SMBv1",
+      "vulnerability_id": "CVE-2024-0021",
+      "evidence": "packets_21.pcap, session_id=862307, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0021"
+    },
+    {
+      "description": "DNS tunneling activity в сети организации. Источник: 10.0.2.22",
+      "asset": "192.168.0.22",
+      "remediation": "Block suspicious DNS servers, implement DNSSEC",
+      "vulnerability_id": "PTNAD-9300",
+      "evidence": "packets_22.pcap, session_id=389367, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "SSH brute force attack в сети организации. Источник: 10.0.2.23",
+      "asset": "192.168.0.23",
+      "remediation": "Configure fail2ban, use key-based authentication",
+      "vulnerability_id": "PTNAD-5688",
+      "evidence": "packets_23.pcap, session_id=681998, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0023"
+    },
+    {
+      "description": "SQL injection attempt в сети организации. Источник: 10.0.2.24",
+      "asset": "server-17.company.local",
+      "remediation": "Implement WAF rules, parameterized queries",
+      "vulnerability_id": "CVE-2024-0024",
+      "evidence": "packets_24.pcap, session_id=838356, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "RDP BlueKeep exploitation в сети организации. Источник: 10.0.2.25",
+      "asset": "192.168.0.25",
+      "remediation": "Apply CVE-2019-0708 patch, restrict RDP access",
+      "vulnerability_id": "PTNAD-9732",
+      "evidence": "packets_25.pcap, session_id=315578, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0025"
+    },
+    {
+      "description": "PrintNightmare attempts в сети организации. Источник: 10.0.2.26",
+      "asset": "192.168.0.26",
+      "remediation": "Stop Print Spooler service on DCs, apply KB5004945",
+      "vulnerability_id": "PTNAD-8134",
+      "evidence": "packets_26.pcap, session_id=791614, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "BloodHound enumeration в сети организации. Источник: 10.0.2.27",
+      "asset": "server-5.company.local",
+      "remediation": "Harden Active Directory, monitor LSASS",
+      "vulnerability_id": "CVE-2024-0027",
+      "evidence": "packets_27.pcap, session_id=391250, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0027"
+    },
+    {
+      "description": "Mimikatz activity detected в сети организации. Источник: 10.0.2.28",
+      "asset": "192.168.0.28",
+      "remediation": "Deploy EDR, isolate compromised hosts",
+      "vulnerability_id": "PTNAD-8582",
+      "evidence": "packets_28.pcap, session_id=528164, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "Cobalt Strike beacon traffic в сети организации. Источник: 10.0.2.29",
+      "asset": "192.168.0.29",
+      "remediation": "Block C2 domains, analyze network traffic",
+      "vulnerability_id": "PTNAD-8175",
+      "evidence": "packets_29.pcap, session_id=970332, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0029"
+    },
+    {
+      "description": "Log4Shell exploitation detected в сети организации. Источник: 10.0.3.30",
+      "asset": "server-47.company.local",
+      "remediation": "Update Log4j to version 2.17.0+",
+      "vulnerability_id": "CVE-2024-0030",
+      "evidence": "packets_30.pcap, session_id=954461, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "EternalBlue SMB scanning в сети организации. Источник: 10.0.3.31",
+      "asset": "192.168.0.31",
+      "remediation": "Apply MS17-010 patch, disable SMBv1",
+      "vulnerability_id": "PTNAD-2559",
+      "evidence": "packets_31.pcap, session_id=144946, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0031"
+    },
+    {
+      "description": "DNS tunneling activity в сети организации. Источник: 10.0.3.32",
+      "asset": "192.168.0.32",
+      "remediation": "Block suspicious DNS servers, implement DNSSEC",
+      "vulnerability_id": "PTNAD-2317",
+      "evidence": "packets_32.pcap, session_id=568347, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "SSH brute force attack в сети организации. Источник: 10.0.3.33",
+      "asset": "server-48.company.local",
+      "remediation": "Configure fail2ban, use key-based authentication",
+      "vulnerability_id": "CVE-2024-0033",
+      "evidence": "packets_33.pcap, session_id=358440, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0033"
+    },
+    {
+      "description": "SQL injection attempt в сети организации. Источник: 10.0.3.34",
+      "asset": "192.168.0.34",
+      "remediation": "Implement WAF rules, parameterized queries",
+      "vulnerability_id": "PTNAD-5197",
+      "evidence": "packets_34.pcap, session_id=469376, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "RDP BlueKeep exploitation в сети организации. Источник: 10.0.3.35",
+      "asset": "192.168.0.35",
+      "remediation": "Apply CVE-2019-0708 patch, restrict RDP access",
+      "vulnerability_id": "PTNAD-8077",
+      "evidence": "packets_35.pcap, session_id=647397, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0035"
+    },
+    {
+      "description": "PrintNightmare attempts в сети организации. Источник: 10.0.3.36",
+      "asset": "server-10.company.local",
+      "remediation": "Stop Print Spooler service on DCs, apply KB5004945",
+      "vulnerability_id": "CVE-2024-0036",
+      "evidence": "packets_36.pcap, session_id=553807, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "BloodHound enumeration в сети организации. Источник: 10.0.3.37",
+      "asset": "192.168.0.37",
+      "remediation": "Harden Active Directory, monitor LSASS",
+      "vulnerability_id": "PTNAD-3264",
+      "evidence": "packets_37.pcap, session_id=648175, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0037"
+    },
+    {
+      "description": "Mimikatz activity detected в сети организации. Источник: 10.0.3.38",
+      "asset": "192.168.0.38",
+      "remediation": "Deploy EDR, isolate compromised hosts",
+      "vulnerability_id": "PTNAD-6070",
+      "evidence": "packets_38.pcap, session_id=317855, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "Cobalt Strike beacon traffic в сети организации. Источник: 10.0.3.39",
+      "asset": "server-42.company.local",
+      "remediation": "Block C2 domains, analyze network traffic",
+      "vulnerability_id": "CVE-2024-0039",
+      "evidence": "packets_39.pcap, session_id=705358, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0039"
+    },
+    {
+      "description": "Log4Shell exploitation detected в сети организации. Источник: 10.0.4.40",
+      "asset": "192.168.0.40",
+      "remediation": "Update Log4j to version 2.17.0+",
+      "vulnerability_id": "PTNAD-6090",
+      "evidence": "packets_40.pcap, session_id=897648, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "EternalBlue SMB scanning в сети организации. Источник: 10.0.4.41",
+      "asset": "192.168.0.41",
+      "remediation": "Apply MS17-010 patch, disable SMBv1",
+      "vulnerability_id": "PTNAD-6589",
+      "evidence": "packets_41.pcap, session_id=471304, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0041"
+    },
+    {
+      "description": "DNS tunneling activity в сети организации. Источник: 10.0.4.42",
+      "asset": "server-20.company.local",
+      "remediation": "Block suspicious DNS servers, implement DNSSEC",
+      "vulnerability_id": "CVE-2024-0042",
+      "evidence": "packets_42.pcap, session_id=190985, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "SSH brute force attack в сети организации. Источник: 10.0.4.43",
+      "asset": "192.168.0.43",
+      "remediation": "Configure fail2ban, use key-based authentication",
+      "vulnerability_id": "PTNAD-1533",
+      "evidence": "packets_43.pcap, session_id=911756, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0043"
+    },
+    {
+      "description": "SQL injection attempt в сети организации. Источник: 10.0.4.44",
+      "asset": "192.168.0.44",
+      "remediation": "Implement WAF rules, parameterized queries",
+      "vulnerability_id": "PTNAD-3638",
+      "evidence": "packets_44.pcap, session_id=737701, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "RDP BlueKeep exploitation в сети организации. Источник: 10.0.4.45",
+      "asset": "server-12.company.local",
+      "remediation": "Apply CVE-2019-0708 patch, restrict RDP access",
+      "vulnerability_id": "CVE-2024-0045",
+      "evidence": "packets_45.pcap, session_id=545000, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0045"
+    },
+    {
+      "description": "PrintNightmare attempts в сети организации. Источник: 10.0.4.46",
+      "asset": "192.168.0.46",
+      "remediation": "Stop Print Spooler service on DCs, apply KB5004945",
+      "vulnerability_id": "PTNAD-1683",
+      "evidence": "packets_46.pcap, session_id=786519, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "BloodHound enumeration в сети организации. Источник: 10.0.4.47",
+      "asset": "192.168.0.47",
+      "remediation": "Harden Active Directory, monitor LSASS",
+      "vulnerability_id": "PTNAD-1240",
+      "evidence": "packets_47.pcap, session_id=946641, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0047"
+    },
+    {
+      "description": "Mimikatz activity detected в сети организации. Источник: 10.0.4.48",
+      "asset": "server-41.company.local",
+      "remediation": "Deploy EDR, isolate compromised hosts",
+      "vulnerability_id": "CVE-2024-0048",
+      "evidence": "packets_48.pcap, session_id=797519, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "Cobalt Strike beacon traffic в сети организации. Источник: 10.0.4.49",
+      "asset": "192.168.0.49",
+      "remediation": "Block C2 domains, analyze network traffic",
+      "vulnerability_id": "PTNAD-7564",
+      "evidence": "packets_49.pcap, session_id=104640, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0049"
+    },
+    {
+      "description": "Log4Shell exploitation detected в сети организации. Источник: 10.0.5.50",
+      "asset": "192.168.0.50",
+      "remediation": "Update Log4j to version 2.17.0+",
+      "vulnerability_id": "PTNAD-7984",
+      "evidence": "packets_50.pcap, session_id=495931, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "EternalBlue SMB scanning в сети организации. Источник: 10.0.5.51",
+      "asset": "server-7.company.local",
+      "remediation": "Apply MS17-010 patch, disable SMBv1",
+      "vulnerability_id": "CVE-2024-0051",
+      "evidence": "packets_51.pcap, session_id=394303, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0051"
+    },
+    {
+      "description": "DNS tunneling activity в сети организации. Источник: 10.0.5.52",
+      "asset": "192.168.1.52",
+      "remediation": "Block suspicious DNS servers, implement DNSSEC",
+      "vulnerability_id": "PTNAD-7327",
+      "evidence": "packets_52.pcap, session_id=289329, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "SSH brute force attack в сети организации. Источник: 10.0.5.53",
+      "asset": "192.168.1.53",
+      "remediation": "Configure fail2ban, use key-based authentication",
+      "vulnerability_id": "PTNAD-7540",
+      "evidence": "packets_53.pcap, session_id=699040, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0053"
+    },
+    {
+      "description": "SQL injection attempt в сети организации. Источник: 10.0.5.54",
+      "asset": "server-31.company.local",
+      "remediation": "Implement WAF rules, parameterized queries",
+      "vulnerability_id": "CVE-2024-0054",
+      "evidence": "packets_54.pcap, session_id=560871, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "RDP BlueKeep exploitation в сети организации. Источник: 10.0.5.55",
+      "asset": "192.168.1.55",
+      "remediation": "Apply CVE-2019-0708 patch, restrict RDP access",
+      "vulnerability_id": "PTNAD-2532",
+      "evidence": "packets_55.pcap, session_id=446723, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0055"
+    },
+    {
+      "description": "PrintNightmare attempts в сети организации. Источник: 10.0.5.56",
+      "asset": "192.168.1.56",
+      "remediation": "Stop Print Spooler service on DCs, apply KB5004945",
+      "vulnerability_id": "PTNAD-7628",
+      "evidence": "packets_56.pcap, session_id=756154, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "BloodHound enumeration в сети организации. Источник: 10.0.5.57",
+      "asset": "server-33.company.local",
+      "remediation": "Harden Active Directory, monitor LSASS",
+      "vulnerability_id": "CVE-2024-0057",
+      "evidence": "packets_57.pcap, session_id=796637, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0057"
+    },
+    {
+      "description": "Mimikatz activity detected в сети организации. Источник: 10.0.5.58",
+      "asset": "192.168.1.58",
+      "remediation": "Deploy EDR, isolate compromised hosts",
+      "vulnerability_id": "PTNAD-1124",
+      "evidence": "packets_58.pcap, session_id=261938, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "Cobalt Strike beacon traffic в сети организации. Источник: 10.0.5.59",
+      "asset": "192.168.1.59",
+      "remediation": "Block C2 domains, analyze network traffic",
+      "vulnerability_id": "PTNAD-1313",
+      "evidence": "packets_59.pcap, session_id=140616, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0059"
+    },
+    {
+      "description": "Log4Shell exploitation detected в сети организации. Источник: 10.0.6.60",
+      "asset": "server-42.company.local",
+      "remediation": "Update Log4j to version 2.17.0+",
+      "vulnerability_id": "CVE-2024-0060",
+      "evidence": "packets_60.pcap, session_id=597023, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "EternalBlue SMB scanning в сети организации. Источник: 10.0.6.61",
+      "asset": "192.168.1.61",
+      "remediation": "Apply MS17-010 patch, disable SMBv1",
+      "vulnerability_id": "PTNAD-7380",
+      "evidence": "packets_61.pcap, session_id=649468, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0061"
+    },
+    {
+      "description": "DNS tunneling activity в сети организации. Источник: 10.0.6.62",
+      "asset": "192.168.1.62",
+      "remediation": "Block suspicious DNS servers, implement DNSSEC",
+      "vulnerability_id": "PTNAD-8452",
+      "evidence": "packets_62.pcap, session_id=538965, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "SSH brute force attack в сети организации. Источник: 10.0.6.63",
+      "asset": "server-45.company.local",
+      "remediation": "Configure fail2ban, use key-based authentication",
+      "vulnerability_id": "CVE-2024-0063",
+      "evidence": "packets_63.pcap, session_id=870955, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0063"
+    },
+    {
+      "description": "SQL injection attempt в сети организации. Источник: 10.0.6.64",
+      "asset": "192.168.1.64",
+      "remediation": "Implement WAF rules, parameterized queries",
+      "vulnerability_id": "PTNAD-7709",
+      "evidence": "packets_64.pcap, session_id=747885, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "RDP BlueKeep exploitation в сети организации. Источник: 10.0.6.65",
+      "asset": "192.168.1.65",
+      "remediation": "Apply CVE-2019-0708 patch, restrict RDP access",
+      "vulnerability_id": "PTNAD-2276",
+      "evidence": "packets_65.pcap, session_id=234948, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0065"
+    },
+    {
+      "description": "PrintNightmare attempts в сети организации. Источник: 10.0.6.66",
+      "asset": "server-17.company.local",
+      "remediation": "Stop Print Spooler service on DCs, apply KB5004945",
+      "vulnerability_id": "CVE-2024-0066",
+      "evidence": "packets_66.pcap, session_id=397129, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "BloodHound enumeration в сети организации. Источник: 10.0.6.67",
+      "asset": "192.168.1.67",
+      "remediation": "Harden Active Directory, monitor LSASS",
+      "vulnerability_id": "PTNAD-8189",
+      "evidence": "packets_67.pcap, session_id=679658, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0067"
+    },
+    {
+      "description": "Mimikatz activity detected в сети организации. Источник: 10.0.6.68",
+      "asset": "192.168.1.68",
+      "remediation": "Deploy EDR, isolate compromised hosts",
+      "vulnerability_id": "PTNAD-3832",
+      "evidence": "packets_68.pcap, session_id=678300, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "Cobalt Strike beacon traffic в сети организации. Источник: 10.0.6.69",
+      "asset": "server-40.company.local",
+      "remediation": "Block C2 domains, analyze network traffic",
+      "vulnerability_id": "CVE-2024-0069",
+      "evidence": "packets_69.pcap, session_id=325503, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0069"
+    },
+    {
+      "description": "Log4Shell exploitation detected в сети организации. Источник: 10.0.7.70",
+      "asset": "192.168.1.70",
+      "remediation": "Update Log4j to version 2.17.0+",
+      "vulnerability_id": "PTNAD-7242",
+      "evidence": "packets_70.pcap, session_id=496041, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "EternalBlue SMB scanning в сети организации. Источник: 10.0.7.71",
+      "asset": "192.168.1.71",
+      "remediation": "Apply MS17-010 patch, disable SMBv1",
+      "vulnerability_id": "PTNAD-9774",
+      "evidence": "packets_71.pcap, session_id=552393, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0071"
+    },
+    {
+      "description": "DNS tunneling activity в сети организации. Источник: 10.0.7.72",
+      "asset": "server-12.company.local",
+      "remediation": "Block suspicious DNS servers, implement DNSSEC",
+      "vulnerability_id": "CVE-2024-0072",
+      "evidence": "packets_72.pcap, session_id=965143, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "SSH brute force attack в сети организации. Источник: 10.0.7.73",
+      "asset": "192.168.1.73",
+      "remediation": "Configure fail2ban, use key-based authentication",
+      "vulnerability_id": "PTNAD-8093",
+      "evidence": "packets_73.pcap, session_id=176891, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0073"
+    },
+    {
+      "description": "SQL injection attempt в сети организации. Источник: 10.0.7.74",
+      "asset": "192.168.1.74",
+      "remediation": "Implement WAF rules, parameterized queries",
+      "vulnerability_id": "PTNAD-5992",
+      "evidence": "packets_74.pcap, session_id=112010, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "RDP BlueKeep exploitation в сети организации. Источник: 10.0.7.75",
+      "asset": "server-2.company.local",
+      "remediation": "Apply CVE-2019-0708 patch, restrict RDP access",
+      "vulnerability_id": "CVE-2024-0075",
+      "evidence": "packets_75.pcap, session_id=515726, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0075"
+    },
+    {
+      "description": "PrintNightmare attempts в сети организации. Источник: 10.0.7.76",
+      "asset": "192.168.1.76",
+      "remediation": "Stop Print Spooler service on DCs, apply KB5004945",
+      "vulnerability_id": "PTNAD-6013",
+      "evidence": "packets_76.pcap, session_id=366283, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "BloodHound enumeration в сети организации. Источник: 10.0.7.77",
+      "asset": "192.168.1.77",
+      "remediation": "Harden Active Directory, monitor LSASS",
+      "vulnerability_id": "PTNAD-9070",
+      "evidence": "packets_77.pcap, session_id=811618, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0077"
+    },
+    {
+      "description": "Mimikatz activity detected в сети организации. Источник: 10.0.7.78",
+      "asset": "server-34.company.local",
+      "remediation": "Deploy EDR, isolate compromised hosts",
+      "vulnerability_id": "CVE-2024-0078",
+      "evidence": "packets_78.pcap, session_id=695901, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "Cobalt Strike beacon traffic в сети организации. Источник: 10.0.7.79",
+      "asset": "192.168.1.79",
+      "remediation": "Block C2 domains, analyze network traffic",
+      "vulnerability_id": "PTNAD-1716",
+      "evidence": "packets_79.pcap, session_id=883245, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0079"
+    },
+    {
+      "description": "Log4Shell exploitation detected в сети организации. Источник: 10.0.8.80",
+      "asset": "192.168.1.80",
+      "remediation": "Update Log4j to version 2.17.0+",
+      "vulnerability_id": "PTNAD-5383",
+      "evidence": "packets_80.pcap, session_id=265982, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "EternalBlue SMB scanning в сети организации. Источник: 10.0.8.81",
+      "asset": "server-26.company.local",
+      "remediation": "Apply MS17-010 patch, disable SMBv1",
+      "vulnerability_id": "CVE-2024-0081",
+      "evidence": "packets_81.pcap, session_id=185756, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0081"
+    },
+    {
+      "description": "DNS tunneling activity в сети организации. Источник: 10.0.8.82",
+      "asset": "192.168.1.82",
+      "remediation": "Block suspicious DNS servers, implement DNSSEC",
+      "vulnerability_id": "PTNAD-6476",
+      "evidence": "packets_82.pcap, session_id=970224, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "SSH brute force attack в сети организации. Источник: 10.0.8.83",
+      "asset": "192.168.1.83",
+      "remediation": "Configure fail2ban, use key-based authentication",
+      "vulnerability_id": "PTNAD-6491",
+      "evidence": "packets_83.pcap, session_id=370553, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0083"
+    },
+    {
+      "description": "SQL injection attempt в сети организации. Источник: 10.0.8.84",
+      "asset": "server-10.company.local",
+      "remediation": "Implement WAF rules, parameterized queries",
+      "vulnerability_id": "CVE-2024-0084",
+      "evidence": "packets_84.pcap, session_id=675930, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "RDP BlueKeep exploitation в сети организации. Источник: 10.0.8.85",
+      "asset": "192.168.1.85",
+      "remediation": "Apply CVE-2019-0708 patch, restrict RDP access",
+      "vulnerability_id": "PTNAD-6172",
+      "evidence": "packets_85.pcap, session_id=161727, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0085"
+    },
+    {
+      "description": "PrintNightmare attempts в сети организации. Источник: 10.0.8.86",
+      "asset": "192.168.1.86",
+      "remediation": "Stop Print Spooler service on DCs, apply KB5004945",
+      "vulnerability_id": "PTNAD-3788",
+      "evidence": "packets_86.pcap, session_id=723323, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "BloodHound enumeration в сети организации. Источник: 10.0.8.87",
+      "asset": "server-14.company.local",
+      "remediation": "Harden Active Directory, monitor LSASS",
+      "vulnerability_id": "CVE-2024-0087",
+      "evidence": "packets_87.pcap, session_id=299065, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0087"
+    },
+    {
+      "description": "Mimikatz activity detected в сети организации. Источник: 10.0.8.88",
+      "asset": "192.168.1.88",
+      "remediation": "Deploy EDR, isolate compromised hosts",
+      "vulnerability_id": "PTNAD-7562",
+      "evidence": "packets_88.pcap, session_id=860826, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "Cobalt Strike beacon traffic в сети организации. Источник: 10.0.8.89",
+      "asset": "192.168.1.89",
+      "remediation": "Block C2 domains, analyze network traffic",
+      "vulnerability_id": "PTNAD-3123",
+      "evidence": "packets_89.pcap, session_id=666487, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0089"
+    },
+    {
+      "description": "Log4Shell exploitation detected в сети организации. Источник: 10.0.9.90",
+      "asset": "server-18.company.local",
+      "remediation": "Update Log4j to version 2.17.0+",
+      "vulnerability_id": "CVE-2024-0090",
+      "evidence": "packets_90.pcap, session_id=349908, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "EternalBlue SMB scanning в сети организации. Источник: 10.0.9.91",
+      "asset": "192.168.1.91",
+      "remediation": "Apply MS17-010 patch, disable SMBv1",
+      "vulnerability_id": "PTNAD-1869",
+      "evidence": "packets_91.pcap, session_id=696507, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0091"
+    },
+    {
+      "description": "DNS tunneling activity в сети организации. Источник: 10.0.9.92",
+      "asset": "192.168.1.92",
+      "remediation": "Block suspicious DNS servers, implement DNSSEC",
+      "vulnerability_id": "PTNAD-6393",
+      "evidence": "packets_92.pcap, session_id=895240, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "SSH brute force attack в сети организации. Источник: 10.0.9.93",
+      "asset": "server-45.company.local",
+      "remediation": "Configure fail2ban, use key-based authentication",
+      "vulnerability_id": "CVE-2024-0093",
+      "evidence": "packets_93.pcap, session_id=693270, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0093"
+    },
+    {
+      "description": "SQL injection attempt в сети организации. Источник: 10.0.9.94",
+      "asset": "192.168.1.94",
+      "remediation": "Implement WAF rules, parameterized queries",
+      "vulnerability_id": "PTNAD-4372",
+      "evidence": "packets_94.pcap, session_id=743065, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "RDP BlueKeep exploitation в сети организации. Источник: 10.0.9.95",
+      "asset": "192.168.1.95",
+      "remediation": "Apply CVE-2019-0708 patch, restrict RDP access",
+      "vulnerability_id": "PTNAD-6891",
+      "evidence": "packets_95.pcap, session_id=777005, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0095"
+    },
+    {
+      "description": "PrintNightmare attempts в сети организации. Источник: 10.0.9.96",
+      "asset": "server-26.company.local",
+      "remediation": "Stop Print Spooler service on DCs, apply KB5004945",
+      "vulnerability_id": "CVE-2024-0096",
+      "evidence": "packets_96.pcap, session_id=330366, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    },
+    {
+      "description": "BloodHound enumeration в сети организации. Источник: 10.0.9.97",
+      "asset": "192.168.1.97",
+      "remediation": "Harden Active Directory, monitor LSASS",
+      "vulnerability_id": "PTNAD-2604",
+      "evidence": "packets_97.pcap, session_id=931734, timestamp=2026-05-16 23:18:59",
+      "severity": "High",
+      "cve": "CVE-2024-0097"
+    },
+    {
+      "description": "Mimikatz activity detected в сети организации. Источник: 10.0.9.98",
+      "asset": "192.168.1.98",
+      "remediation": "Deploy EDR, isolate compromised hosts",
+      "vulnerability_id": "PTNAD-9580",
+      "evidence": "packets_98.pcap, session_id=642184, timestamp=2026-05-16 23:18:59",
+      "severity": "Medium",
+      "cve": null
+    },
+    {
+      "description": "Cobalt Strike beacon traffic в сети организации. Источник: 10.0.9.99",
+      "asset": "server-25.company.local",
+      "remediation": "Block C2 domains, analyze network traffic",
+      "vulnerability_id": "CVE-2024-0099",
+      "evidence": "packets_99.pcap, session_id=194568, timestamp=2026-05-16 23:18:59",
+      "severity": "Low",
+      "cve": "CVE-2024-0099"
+    },
+    {
+      "description": "Log4Shell exploitation detected в сети организации. Источник: 10.0.10.100",
+      "asset": "192.168.1.100",
+      "remediation": "Update Log4j to version 2.17.0+",
+      "vulnerability_id": "PTNAD-3161",
+      "evidence": "packets_100.pcap, session_id=339380, timestamp=2026-05-16 23:18:59",
+      "severity": "Critical",
+      "cve": null
+    }
+  ],
+  "report": {
+    "date": "2026-05-16",
+    "title": "PT NAD Расширенный отчет - Неделя 16",
+    "summary": "Комплексный отчет за период с 10.05.2026 по 16.05.2026. Выявлены критические уязвимости и аномалии в трафике.",
+    "author": "PT NAD v4.2"
+  }
+}

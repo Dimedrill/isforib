@@ -1,0 +1,21 @@
+title,description,severity,vulnerability_id,hostname,ip,remediation,evidence
+Уязвимость Log4Shell в Apache Log4j2,Удалённое выполнение кода через JNDI инъекцию в Apache Log4j2,critical,CVE-2021-44228,web-server-01,192.168.10.25,Обновите Log4j до версии 2.17.0 и выше,log4shell_poc.log
+Уязвимость Heartbleed в OpenSSL,Утечка памяти в OpenSSL позволяющая получить закрытые ключи,high,CVE-2014-0160,ssl-gateway,10.0.2.100,Обновите OpenSSL до версии 1.0.1g,heartbeat_test.pcap
+Несанкционированный доступ через PrintNightmare,Удалённое выполнение кода через Windows Print Spooler,critical,CVE-2021-34527,print-server,10.0.5.12,Установите обновление KB5004945,print_spooler.log
+Некорректная обработка HTTP запросов в Nginx,Уязвимость request smuggling позволяющая обходить ограничения доступа,high,CVE-2022-41742,nginx-proxy,10.0.0.99,Обновите Nginx до версии 1.22.1,smuggling_test.txt
+Уязвимость Dirty Pipe в ядре Linux,Перезапись произвольных файлов через конкурентный доступ к pipe,high,CVE-2022-0847,linux-server,192.168.5.10,Обновите ядро до версии 5.16.11,dirty_pipe_exploit.c
+Уязвимость Follina в Microsoft Office,Удалённое выполнение кода через MSDT при открытии специально созданного документа,high,CVE-2022-30190,workstation-01,192.168.0.50,Временно отключите протокол MSDT,office_document.doc
+Переполнение буфера в sudo,Повышение привилегий через переполнение буфера в sudo,high,CVE-2021-3156,dns-server-02,192.168.5.20,Обновите sudo до версии 1.9.5p2,sudo_exploit.log
+Сквозная навигация в Apache HTTP Server,Доступ к файлам вне корня веб-сервера через path traversal,high,CVE-2021-41773,apache-web,192.168.1.100,Обновите Apache до версии 2.4.51,path_traversal_test.txt
+Подмена пакетов в Python pip,Установка вредоносных пакетов через атаку typosquatting,medium,CVE-2021-3572,dev-server,10.0.2.50,Используйте хеши и проверяйте источники пакетов,pip_audit.log
+Эскалация привилегий в Docker,Побег из контейнера через уязвимость в runc,high,CVE-2024-21626,docker-host,172.18.0.15,Обновите runc до версии 1.1.12,docker_escape.log
+Криптографическая уязвимость в OpenSSL,Некорректная реализация шифрования позволяющая расшифровать трафик,medium,CVE-2020-1968,vpn-gateway,10.0.1.50,Обновите OpenSSL до версии 1.1.1h,ssl_decrypt_test.pcap
+Небезопасная десериализация в Apache ActiveMQ,Удалённое выполнение кода через подложные Java объекты,critical,CVE-2023-46604,mq-server,10.2.3.40,Обновите ActiveMQ до версии 5.18.3,activemq_deserialize.log
+Обход аутентификации в Grafana,Неавторизованный доступ к дашбордам через API обход,high,CVE-2023-3128,grafana,192.168.1.200,Обновите Grafana до версии 9.5.5,grafana_bypass.log
+Уязвимость в GitLab CI/CD,Выполнение произвольных команд через pipeline,critical,CVE-2021-22205,gitlab-server,10.0.0.100,Обновите GitLab до версии 13.10.3,gitlab_rce.py
+Spring4Shell RCE,Удалённое выполнение кода через параметры запроса в Spring Framework,critical,CVE-2022-22965,spring-app,172.16.1.100,Обновите Spring Framework до 5.3.18+,spring4shell_detected.txt
+Слабый протокол SSLv3,Poodle-атака позволяющая расшифровать SSL трафик,low,CVE-2014-3566,legacy-server,10.5.5.5,Отключите поддержку SSLv3,ssl_test_report.log
+Уязвимость в Redis Lua,Побег из песочницы Lua в Redis позволяющий выполнить произвольный код,high,CVE-2022-0543,redis-cache,192.168.15.40,Обновите Redis до версии 6.2.7 или 7.0.0,redis_lua_exec.log
+SQL инъекция в Django,Возможность SQL инъекции через неправильную обработку кавычек,medium,CVE-2021-35042,django-app,172.16.5.10,Обновите Django до версии 3.2.20 или 4.0.8,django_sql_inject.log
+Обход пути в Prometheus,Чтение произвольных файлов через path traversal в metrics endpoint,medium,CVE-2022-46146,prometheus,10.0.3.75,Обновите Prometheus до версии 2.40.1,prometheus_traversal.txt
+Утечка информации в Elasticsearch,Утечка данных через специально созданные запросы,medium,CVE-2023-31420,elasticsearch,10.10.10.25,Обновите Elasticsearch до версии 8.7.0 или 7.17.10,elasticsearch_leak.txt
